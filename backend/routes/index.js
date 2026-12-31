@@ -91,7 +91,7 @@ const routes = (app) => {
           // Fallback: send response manually
           res.status(200).json({
             success: true,
-            message: "Todo updated successfully",
+            message: "Todos updated successfully",
             data: updatedTodo
           });
         }
