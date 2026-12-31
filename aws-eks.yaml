@@ -135,7 +135,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: 245908834760.dkr.ecr.ap-southeast-1.amazonaws.com/todo-app-frontend
+        image: 245908834760.dkr.ecr.ap-southeast-1.amazonaws.com/todo-app-frontend:latest
         resources:
           requests:
             memory: "256Mi"
