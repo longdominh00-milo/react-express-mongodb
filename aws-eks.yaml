@@ -96,7 +96,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: 430950558682.dkr.ecr.ap-southeast-1.amazonaws.com/todo-backend:latest
+        image: 245908834760.dkr.ecr.ap-southeast-1.amazonaws.com/todo-app-backend:latest
         resources:
           requests:
             memory: "256Mi"
@@ -135,7 +135,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: 430950558682.dkr.ecr.ap-southeast-1.amazonaws.com/todo-frontend:latest
+        image: 245908834760.dkr.ecr.ap-southeast-1.amazonaws.com/todo-app-frontend
         resources:
           requests:
             memory: "256Mi"
