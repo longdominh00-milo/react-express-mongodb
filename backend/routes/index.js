@@ -155,7 +155,7 @@ const routes = (app) => {
           // Fallback: send response manually
           res.status(200).json({
             success: true,
-            message: "Todo deleted successfully",
+            message: "Todos deleted successfully",
             data: deletedTodo
           });
         }
